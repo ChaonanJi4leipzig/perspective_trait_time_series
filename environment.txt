@@ -1,0 +1,3 @@
+Validation interpreter: Python 3.11.6
+Validated plotting environment: see requirements.txt
+Figures use Arial when installed; validation used Arial.
